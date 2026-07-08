@@ -7,10 +7,10 @@ body{
 }
 .header-menu{
 width: 50%;
-height: 10dvh;
+height: 8dvh;
 
 position: absolute;
-left: 23.5%;
+left: 25%;
 top: 2%;
 border-radius: 15px;
 background-color:rgb(60, 82, 109) ;
@@ -33,6 +33,7 @@ box-shadow: 1px 1px 10px rgba(0,0,0,0.5);
     transition: 0.5s;
     &:hover{
         background-color: rgb(88, 255, 144);
+        box-shadow: 1px 1px 10px rgba(88, 255, 144,0.5);
     }
 
 }
@@ -51,7 +52,8 @@ box-shadow: 1px 1px 10px rgba(0,0,0,0.5);
     font-size: 23px;
     transition: 0.5s;
     &:hover{
-        background-color: rgb(88, 255, 144);
+        background-color: rgb(180, 88, 255);
+        box-shadow: 1px 1px 10px rgba(180, 88, 255,0.5);
     }
 }
 .header-blockblog{
@@ -69,7 +71,8 @@ box-shadow: 1px 1px 10px rgba(0,0,0,0.5);
     font-size: 23px;
     transition: 0.5s;
     &:hover{
-        background-color: rgb(88, 255, 144);
+        background-color: rgb(224, 255, 88);
+        box-shadow: 1px 1px 10px rgba(224, 255, 88,0.5);
     }
 }
 .header-blockportefolio{
@@ -87,7 +90,8 @@ box-shadow: 1px 1px 10px rgba(0,0,0,0.5);
     font-size: 23px;
     transition: 0.5s;
     &:hover{
-        background-color: rgb(88, 255, 144);
+        background-color: rgb(255, 113, 88);
+        box-shadow: 1px 1px 10px rgba(255, 113, 88,0.5);
     }
 }
 .header-blockcontact{
@@ -105,6 +109,7 @@ box-shadow: 1px 1px 10px rgba(0,0,0,0.5);
     font-size: 23px;
     transition: 0.5s;
     &:hover{
-        background-color: rgb(88, 255, 144);
+        background-color: rgb(88, 91, 255);
+         box-shadow: 1px 1px 10px rgba(88, 91, 255,0.5);
     }
 }
